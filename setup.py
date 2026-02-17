@@ -52,7 +52,9 @@ setup(name="katbeam",
       keywords="meerkat ska",
       zip_safe=False,
       python_requires=">=2.7, !=3.0.*, !=3.1.*, !=3.2.*, !=3.3.*, <4",
-      setup_requires=["katversion"],
+      setup_requires=[
+          "wheel",
+          "katversion@git+https://github.com/Sefa76/katversion@deprecation_pkg_resources"],
       use_katversion=True,
       install_requires=[
           "numpy",
