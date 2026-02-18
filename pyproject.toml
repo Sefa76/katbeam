@@ -1,0 +1,33 @@
+[build-system]
+requires = [
+    "setuptools>=64",
+    "wheel",
+    "katversion@git+https://github.com/Sefa76/katversion@modernize_package_dist",
+    ]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "katbeam"
+dynamic = ["version", "readme"]
+
+description = "Karoo Array Telescope primary beam model library"
+requires-python = ">=2.7, !=3.0.*, !=3.1.*, !=3.2.*, !=3.3.*, <4"
+dependencies = ["numpy"]
+keywords = ["meerkat", "ska"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python",
+    "Topic :: Scientific/Engineering :: Astronomy",
+]
+
+authors = [
+  { name = "Mattieu de Villiers", email = "mattieu@ska.ac.za" }
+]
+
+license = "BSD-3-Clause"
+
+[project.urls]
+Homepage = "https://github.com/ska-sa/katbeam"
+
